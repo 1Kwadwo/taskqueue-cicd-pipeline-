@@ -1,8 +1,6 @@
 # TaskQueueApi
 
-[![CI/CD Pipeline](https://github.com/1Kwadwo/taskqueue-cicd-pipeline-/actions/workflows/ci.yml/badge.svg)](https://github.com/1Kwadwo/taskqueue-cicd-pipeline-/actions/workflows/ci.yml)
-
-TaskQueueApi is a lightweight, high-performance in-memory task queue Web API built with **ASP.NET Core (.NET 8)**. The project is designed to demonstrate clean architecture patterns, robust unit testing, Docker containerization, and automated GitHub Actions CI/CD workflows.
+TaskQueueApi is a lightweight, high-performance in-memory task queue Web API built with **ASP.NET Core (.NET 8)**. The project is designed to demonstrate clean architecture patterns, robust unit testing, and Docker containerization.
 
 ---
 
@@ -10,7 +8,6 @@ TaskQueueApi is a lightweight, high-performance in-memory task queue Web API bui
 - **Web API Core**: ASP.NET Core Minimal APIs (.NET 8)
 - **Unit Testing**: xUnit, .NET Test SDK
 - **Containerization**: Docker (Multi-stage build)
-- **CI/CD**: GitHub Actions, GitHub Container Registry (GHCR)
 
 ---
 
@@ -100,19 +97,5 @@ Prerequisites: [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ---
 
-## CI/CD Pipeline Workflow
 
-The GitHub Actions workflow is defined in [.github/workflows/ci.yml](.github/workflows/ci.yml) and performs the following automation:
-
-1. **Triggering**: Runs on every `push` and `pull_request` target to the `main` branch.
-2. **Build and Test**:
-   - Checks out the code.
-   - Sets up the .NET 8 SDK environment.
-   - Restores Nuget dependencies, builds the solution, and runs all 10 xUnit tests. If any tests fail, the workflow immediately fails.
-3. **Docker Build**:
-   - Configures Buildx.
-   - Builds the Docker image.
-4. **Publish to GHCR**:
-   - On a direct `push` to `main` only, it signs into the GitHub Container Registry (`ghcr.io`) using the system-provided `GITHUB_TOKEN`.
-   - Pushes the image tagged with the commit SHA and `latest` tag.
 
