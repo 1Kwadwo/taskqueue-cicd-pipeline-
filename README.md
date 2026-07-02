@@ -1,6 +1,6 @@
 # TaskQueueApi
 
-[![CI/CD Pipeline](https://github.com/<OWNER>/<REPOSITORY>/actions/workflows/ci.yml/badge.svg)](https://github.com/<OWNER>/<REPOSITORY>/actions/workflows/ci.yml)
+[![CI/CD Pipeline](https://github.com/1Kwadwo/taskqueue-cicd-pipeline-/actions/workflows/ci.yml/badge.svg)](https://github.com/1Kwadwo/taskqueue-cicd-pipeline-/actions/workflows/ci.yml)
 
 TaskQueueApi is a lightweight, high-performance in-memory task queue Web API built with **ASP.NET Core (.NET 8)**. The project is designed to demonstrate clean architecture patterns, robust unit testing, Docker containerization, and automated GitHub Actions CI/CD workflows.
 
@@ -116,4 +116,3 @@ The GitHub Actions workflow is defined in [.github/workflows/ci.yml](.github/wor
    - On a direct `push` to `main` only, it signs into the GitHub Container Registry (`ghcr.io`) using the system-provided `GITHUB_TOKEN`.
    - Pushes the image tagged with the commit SHA and `latest` tag.
 
-> **Note**: Update `<OWNER>` and `<REPOSITORY>` in the workflow status badge URL at the top of this file to display your repository's actual build status.
